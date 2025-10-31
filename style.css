@@ -1,0 +1,156 @@
+html{
+    font-size: 2vmin;
+}
+
+body {
+    margin: 0;
+    border: none;
+}
+
+
+.my-container {
+    border: none;
+}
+
+
+.sidebar {
+    border-right: 1px solid black;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.searchbar {
+    border-bottom: 1px solid black;
+    display: flex;
+}
+
+.search-input{
+    background-color: rgba(0, 0, 0, 0.2);
+    border: none;
+    border-radius: 10% / 100%;
+    padding-top: 1rem;
+    margin-left: 2.5%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    width: 95%;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.search-button {
+    margin-top: 30%;
+    border: none;
+    background-color: white;
+    font-size: 2rem;
+}
+
+.search-button:hover {
+    background-color: #EEEEFF;
+}
+
+.menu-button {
+    margin-top: 30%;
+    margin-left: 30%;
+    border: none;
+    background-color: white;
+    font-size: 2rem;
+}
+
+.menu-button:hover {
+    background-color: #EEEEFF;
+}
+
+.my-row {
+    border: none;
+}
+
+
+.selection-list {
+    border: none;
+    overflow-y: auto;
+    height: 85vh;
+}
+
+@media (min-width: 768px) {
+  .selection-list {
+    border-right: 1px solid black;
+  }
+}
+
+.email {
+    border: none;
+    border-bottom: 1px solid black;
+}
+
+.my-col {
+    border: none;
+}
+
+.compose-button {
+    padding: 1rem;
+    margin: 1rem auto;
+    font-size: 2rem;
+    background-color: white;
+    border: none;
+    border-radius: 15%;
+    box-shadow: 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.compose-button:hover {
+    background-color: #EEEEFF;
+}
+
+.sidebar-text {
+    margin: 2rem auto;
+}
+
+.sidebar-text:hover {
+    background-color: #EEEEFF;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.lightblue{
+    background-color: lightblue;
+}
+
+.circle {
+    border-radius: 50%;
+    margin-top: 2rem;
+    padding-left: 0.75rem;
+    padding-right: 2.5rem;
+}
+
+.email-line {
+    border-bottom: 1px solid black;
+}
+
+.selected {
+    background-color: #DDDDFF;
+}
+
+.email-line:hover{
+    background-color: #EEEEFF;
+}
+
+
+.email-header{
+    border-bottom: 1px solid black;
+}
